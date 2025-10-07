@@ -8,8 +8,8 @@ req = requests.get(link, headers=headers)
 alerts = req.json()
 
 with open("weatherjson.txt", 'w') as wj:
-    for key in alerts:
-        wj.write(str(key,' : ', alerts[key]))
+    data = json.load(wj)
+    wj.write(data['features'][''])
 
 
 
